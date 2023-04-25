@@ -8,4 +8,4 @@ The backlog of the TSP Heuristics project consists of a list of algorithms to im
 * Insertion
   * ~~Nearest insertion~~
   * ~~Farthest insertion~~
-  * ~~Min-max insertion~~: insert the farthest node, and select its position in the route to maximize the cost.
+  * ~~Min-max insertion~~: insert the node whose minimal distance to a tour node is maximal.
