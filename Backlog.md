@@ -14,3 +14,6 @@ The backlog of the TSP Heuristics project consists of a list of algorithms to im
   * Random insertion
   * Largest sum insertion: insert the node whose sum of distances to tour nodes is maximal.
   * Smallest sum insertion: insert the node whose sum of distances to tour nodes is minimal.
+* Spanning tree
+* Savings method
+* Greedy algorithm
